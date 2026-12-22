@@ -1,2 +1,2 @@
 # space-invaders-dos
-My updated to v02 ( James Eibisch ) 
+My update to James Eibisch's v02 (Dec 2000) 

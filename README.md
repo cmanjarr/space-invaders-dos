@@ -1,6 +1,6 @@
 # space-invaders-dos
 My update to James Eibisch's v02 (Dec 2000) 
-* Now it tracks, store and shows the highest score
+* Now it tracks, storer and shows the highest score
 * Now invaders are shown with different colors.   ( they were all white)
 
 ## Download:  

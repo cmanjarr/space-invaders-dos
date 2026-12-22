@@ -187,8 +187,8 @@ INV78-03.EXE
 
 ********** HISTORY
 v03  - Dec 2026
-Track, display HighScore and store it with player's name in a HISCORE.DAT file.  
-Invaders show with different colors per row
+Track, display and store high score with player's name in a HISCORE.DAT file.  
+Invaders are shown with different colours per row
 
 v02  - Dec 2000
 ---------------

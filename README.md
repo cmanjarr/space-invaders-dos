@@ -13,7 +13,7 @@ My update to James Eibisch's v02 (Dec 2000)
 Execute in dosbox-x
 
 ### Ubuntu
-Review https://snapcraft.io/install/dosbox-x/ubuntu
+Review https://snapcraft.io/install/dosbox-x/ubuntu and install
 
 ```bash
 # enable snap
@@ -24,8 +24,11 @@ sudo snap install dosbox-x
 ```
 
 Download and unzip INV78-03.zip under folder like /usr/local/dos/games
+
 Run dosbox-x
+```CMD
 mount g /home/dos/games
 g:
 cd INV78-03
 INV78-03.EXE
+```

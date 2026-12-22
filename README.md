@@ -8,3 +8,24 @@ My update to James Eibisch's v02 (Dec 2000)
 * See INV78-03.TXT for more details.
 
 ![Space Invaders](/INV78-03_01.png)
+
+## Execute
+Execute in dosbox-x
+
+### Ubuntu
+Review https://snapcraft.io/install/dosbox-x/ubuntu
+
+```bash
+# enable snap
+sudo apt update
+sudo apt install snapd
+# install
+sudo snap install dosbox-x
+```
+
+Download and unzip INV78-03.zip under folder like /usr/local/dos/games
+Run dosbox-x
+mount g /home/dos/games
+g:
+cd INV78-03
+INV78-03.EXE

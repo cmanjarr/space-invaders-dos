@@ -1,6 +1,6 @@
 # space-invaders-dos
 My update to James Eibisch's v02 (Dec 2000) 
-* Now it tracks, storer and shows the highest score
+* Now it tracks, stores and shows the highest score
 * Now invaders are shown with different colors.   ( they were all white)
 
 ## Download:  
@@ -27,7 +27,7 @@ Download and unzip INV78-03.zip under folder like /usr/local/dos/games
 
 Run dosbox-x
 ```CMD
-mount g /home/dos/games
+mount g /user/local/dos/games
 g:
 cd INV78-03
 INV78-03.EXE
